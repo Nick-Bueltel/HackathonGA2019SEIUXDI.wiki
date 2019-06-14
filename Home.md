@@ -1,12 +1,12 @@
 Hackathon 2019 SEI/UXDI - GAmeChangers
 
-Allison Waldrop - UXDI
+Allison Waldrop - Lead Designer
 
-Andrew Miscoe - SEI
+Andrew Miscoe - Database Management, CSS junkie, Software Engineer
 
-Kipaya Kapiga - UXDI
+Kipaya Kapiga - Scrum Master, Designer
 
-Nick Bueltel - SEI
+Nick Bueltel - GitHub Manager, Software Engineer
 
 Links:
 
