@@ -1,4 +1,12 @@
-Welcome to the HackathonGA2019SEIUXDI wiki!
+Hackathon 2019 SEI/UXDI - GAmeChangers
+
+Allison Waldrop - UXDI
+
+Andrew Miscoe - SEI
+
+Kipaya Kapiga - UXDI
+
+Nick Bueltel - SEI
 
 Links:
 
